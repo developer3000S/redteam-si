@@ -1,0 +1,78 @@
+# RED TEAM PLATFORM Configuration
+version: 1.0.0
+
+# General settings
+general:
+  language: RU
+  debug: false
+  timeout: 30
+
+# Profiles
+profiles:
+  # Raspberry Pi optimized (low resource)
+  arm_mini:
+    resource_usage: 0
+    parallel_threads: 2
+    timeout_multiplier: 1
+  
+  # Raspberry Pi full mode
+  arm_full:
+    resource_usage: 1
+    parallel_threads: 4
+    timeout_multiplier: 2
+  
+  # Standard (default)
+  standard:
+    resource_usage: 1
+    parallel_threads: 4
+    timeout_multiplier: 1
+
+# Network scope
+network_scope:
+  # Target networks
+  target_networks:
+    - "192.168.1.0/24"
+    - "10.0.0.0/8"
+  
+  # Exclude these subnets from scanning
+  exclude_subnets:
+    - "192.168.1.100/32"  # Single host (printer)
+    - "192.168.1.200/32"  # Server
+
+# Egress control (security)
+egress_control:
+  enabled: true
+  egress_guard_mode: "strict"
+  dns_lookup:
+    - "*.in-scope.local"
+    - "updates.kali.org"
+    - "*.github.com"
+
+# Agent orchestrator (AI agents)
+agent_orchestrator:
+  enabled: false
+  strategy: "round_robin"
+  priority: "normal"
+  config_path: "./config/agents"
+
+# Logging
+logging:
+  level: "info"
+  file: "/var/log/redteam.log"
+  max_size_mb: 50
+  retention_days: 30
+
+# Tools integration (paths for external tools)
+tools:
+  nmap: "/usr/bin/nmap"
+  metasploit: "/opt/metasploit-framework/"
+  sqlmap: "/usr/bin/sqlmap"
+  hydra: "/usr/bin/hydra"
+  masscan: "/usr/bin/masscan"
+
+# Report template
+reports:
+  default_format: "pdf"
+  include_mitre: true
+  include_owasp: true
+  template_path: "./resources/templates"

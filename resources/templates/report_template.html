@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED TEAM REPORT</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 30px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { color: #c00; border-bottom: 2px solid #c00; }
+        .section { margin: 20px 0; }
+        .highlight { background: #ffeb3b; padding: 2px 5px; }
+        .critical { color: #d32f2f; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #333; color: white; }
+        .good { color: #2e7d32; }
+        .warning { color: #f57c00; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ RED TEAM REPORT</h1>
+        <div class="section">
+            <p><strong>Date:</strong> {{DATE}}</p>
+            <p><strong>Target:</strong> {{TARGET}}</p>
+            <p><strong>Duration:</strong> {{DURATION}}</p>
+        </div>
+        
+        <h2>Summary</h2>
+        <p>{{SUMMARY}}</p>
+        
+        <h2>Findings</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Severity</th>
+                    <th>Title</th>
+                    <th>Description</th>
+                    <th>Mitre ATT&CK</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{FINDINGS}}
+            </tbody>
+        </table>
+        
+        <h2>Recommendations</h2>
+        <p>{{RECOMMENDATIONS}}</p>
+    </div>
+</body>
+</html>

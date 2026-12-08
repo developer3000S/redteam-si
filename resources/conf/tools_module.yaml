@@ -1,0 +1,49 @@
+# External tools mapping for agents
+# Use this to configure which tools are available
+
+# Recon module
+recon:
+  openosint:
+    description: "OpenOSINT OSINT Agent"
+    command: "python3 -m openosint"
+    enabled: true
+  reize:
+    description: "Reize Cyber Intelligence Platform"
+    command: "./reize/bin/reize"
+    enabled: false
+  
+# Offensive tools
+offensive:
+  nmap:
+    description: "Port scanner network discovery"
+    command: "nmap"
+    params: "-sC -sV"
+    enabled: true
+  metasploit:
+    description: "Metasploit Framework"
+    command: "msfconsole"
+    enabled: true
+  sqlmap:
+    description: "SQL injection automation tool"
+    command: "sqlmap"
+    params: "--batch --tamper"
+    enabled: true
+  honeyt:
+    description: "Password attack tool"
+    command: "hydra"
+    enabled: true
+
+# Vulnerability management
+vuln_mgmt:
+  vulnpilot:
+    description: "VulnPilot scanner ruler"
+    command: "vulnpilot"
+    enabled: false
+  arguswatch:
+    description: "ArgusWatch threat intelligence"
+    command: "arguswatch"
+    enabled: false
+
+```
+
+Note: These external tools must be installed separately and available in PATH or configured paths.
