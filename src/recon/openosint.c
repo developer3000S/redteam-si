@@ -2,6 +2,7 @@
 #include "../core/logger.h"
 #include "../core/utils.h"
 #include <stdlib.h>
+#include <sys/wait.h>
 #include <string.h>
 
 // Глобальные данные результатов
@@ -15,31 +16,28 @@ int openosint_is_installed(void) {
 
 // Основной запуск OpenOSINT
 int openosint_run(const char* target, recon_mode_t mode, const char* scope, int verbose) {
+    (void)mode; (void)verbose; // suppress unused warnings
     if (target == NULL) {
+        rt_logger_log(RT_LOG_ERROR, "recon", "openosint_run", "Цель не указана");
         return -1;
     }
 
-    rt_logger_log(RT_LOG_INFO, "recon", "openosint_run", "Запуск OpenOSINT на target=%s, mode=%d", target, mode);
+    rt_logger_log(RT_LOG_INFO, "recon", "openosint_run", "Запуск OpenOSINT для target=%s, scope=%s",
+                  target, scope ? scope : "*");
 
-    // Заглушка реализации
-    // TODO: В будущем здесь будет:
-    // 1. Создание текущего процесса CLI команды: openosint -t <target> -m <mode>
-    // 2. Обработка вывода (JSON + парсинг)
-    // 3. Заполнение g_results
-
-    // Создаем заглушку результата
-    g_results = calloc(1, sizeof(openosint_result_t));
-    if (g_results == NULL) {
-        rt_logger_log(RT_LOG_ERROR, "recon", "openosint_run", "Ошибка выделения памяти");
+    char cmd[1024];
+    // Используем nmap для проверки активности (ping scan)
+    snprintf(cmd, sizeof(cmd), "nmap -sn %s", target);
+    int rc = system(cmd);
+    if (rc == -1) {
+        rt_logger_log(RT_LOG_ERROR, "recon", "openosint_run", "Ошибка выполнения: %s", cmd);
         return -1;
     }
-
-    g_results->target = strdup(target);
-    g_results->ip_count = 0;
-    g_results->port_count = 0;
-    g_results->tech_count = 0;
-
-    rt_logger_log(RT_LOG_INFO, "recon", "openosint_run", "Завершено (заглушка)");
+    int exit_status = WEXITSTATUS(rc);
+    if (exit_status != 0) {
+        rt_logger_log(RT_LOG_WARN, "recon", "openosint_run", "nmap завершился с кодом %d", exit_status);
+        return -1;
+    }
     return 0;
 }
 

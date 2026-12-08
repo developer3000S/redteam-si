@@ -167,20 +167,34 @@ int rt_parser_parse(int argc, char** argv, rt_cli_command_t** cmd, rt_cli_args_t
     while ((opt = getopt(argc, argv, optstring)) != -1) {
         switch (opt) {
             case 't': // target
+                strncpy(args->target, optarg, sizeof(args->target) - 1);
+                args->target[sizeof(args->target) - 1] = '\0';
                 break;
             case 'm': // mode
+                strncpy(args->mode, optarg, sizeof(args->mode) - 1);
+                args->mode[sizeof(args->mode) - 1] = '\0';
                 break;
             case 's': // scope
+                strncpy(args->scope, optarg, sizeof(args->scope) - 1);
+                args->scope[sizeof(args->scope) - 1] = '\0';
                 break;
-            case 'l': // tool
+            case 'l': // tool (переназначено на режим для совместимости)
+                strncpy(args->mode, optarg, sizeof(args->mode) - 1);
+                args->mode[sizeof(args->mode) - 1] = '\0';
                 break;
-            case 'v': // vectors
+            case 'v': // vectors (игнорируется)
                 break;
             case 'a': // agent
+                strncpy(args->agent, optarg, sizeof(args->agent) - 1);
+                args->agent[sizeof(args->agent) - 1] = '\0';
                 break;
             case 'p': // priority
+                strncpy(args->priority, optarg, sizeof(args->priority) - 1);
+                args->priority[sizeof(args->priority) - 1] = '\0';
                 break;
             case 'f': // format
+                strncpy(args->format, optarg, sizeof(args->format) - 1);
+                args->format[sizeof(args->format) - 1] = '\0';
                 break;
             case '?': return -1;
             default: break;

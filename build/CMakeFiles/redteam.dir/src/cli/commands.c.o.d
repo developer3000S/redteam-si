@@ -159,4 +159,7 @@ CMakeFiles/redteam.dir/src/cli/commands.c.o: \
  /usr/include/linux/ioctl.h /usr/lib/linux/uapi/arm64/asm/ioctl.h \
  /usr/include/asm-generic/ioctl.h /usr/include/linux/sockios.h \
  /usr/include/aarch64-linux-gnu/bits/ioctl-types.h \
- /usr/include/aarch64-linux-gnu/sys/ttydefaults.h
+ /usr/include/aarch64-linux-gnu/sys/ttydefaults.h \
+ /root/soft/redteam-si/src/recon/openosint.h \
+ /root/soft/redteam-si/src/offensive/attacks.h \
+ /root/soft/redteam-si/src/core/logger.h

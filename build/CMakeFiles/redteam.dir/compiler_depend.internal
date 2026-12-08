@@ -1391,8 +1391,11 @@ CMakeFiles/redteam.dir/src/cli/commands.c.o
  /root/soft/redteam-si/src/cli/commands.h
  /root/soft/redteam-si/src/cli/parser.h
  /root/soft/redteam-si/src/core/config.h
+ /root/soft/redteam-si/src/core/logger.h
  /root/soft/redteam-si/src/core/redteam.h
  /root/soft/redteam-si/src/core/utils.h
+ /root/soft/redteam-si/src/offensive/attacks.h
+ /root/soft/redteam-si/src/recon/openosint.h
  /usr/include/aarch64-linux-gnu/bits/atomic_wide_counter.h
  /usr/include/aarch64-linux-gnu/bits/byteswap.h
  /usr/include/aarch64-linux-gnu/bits/cloexec.h

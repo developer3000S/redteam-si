@@ -1382,8 +1382,11 @@ CMakeFiles/redteam.dir/src/cli/commands.c.o: /root/soft/redteam-si/src/cli/comma
   /root/soft/redteam-si/src/cli/commands.h \
   /root/soft/redteam-si/src/cli/parser.h \
   /root/soft/redteam-si/src/core/config.h \
+  /root/soft/redteam-si/src/core/logger.h \
   /root/soft/redteam-si/src/core/redteam.h \
   /root/soft/redteam-si/src/core/utils.h \
+  /root/soft/redteam-si/src/offensive/attacks.h \
+  /root/soft/redteam-si/src/recon/openosint.h \
   /usr/include/aarch64-linux-gnu/bits/atomic_wide_counter.h \
   /usr/include/aarch64-linux-gnu/bits/byteswap.h \
   /usr/include/aarch64-linux-gnu/bits/cloexec.h \
@@ -4812,7 +4815,11 @@ CMakeFiles/redteam.dir/src/core/logger.c.o:
 
 /root/soft/redteam-si/src/platform/platform.h:
 
-/root/soft/redteam-si/src/offensive/attacks.h:
+/root/soft/redteam-si/src/offensive/attacks.c:
+
+/lib/aarch64-linux-gnu/libcrypto.so:
+
+/root/soft/redteam-si/src/intel/intel.h:
 
 /usr/include/asm-generic/socket.h:
 
@@ -5052,6 +5059,8 @@ CMakeFiles/redteam.dir/src/vuln_mgmt/arguswatch.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/libc-header-start.h:
 
+/root/soft/redteam-si/src/offensive/attacks.h:
+
 /usr/include/aarch64-linux-gnu/bits/types/struct_statx_timestamp.h:
 
 /usr/include/aarch64-linux-gnu/bits/unistd_ext.h:
@@ -5088,8 +5097,6 @@ CMakeFiles/redteam.dir/src/vuln_mgmt/arguswatch.c.o:
 
 /usr/lib/linux/uapi/arm64/asm/posix_types.h:
 
-/root/soft/redteam-si/src/offensive/attacks.c:
-
 CMakeFiles/redteam.dir/src/ai_agents/agent.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/pthreadtypes-arch.h:
@@ -5097,10 +5104,6 @@ CMakeFiles/redteam.dir/src/ai_agents/agent.c.o:
 /usr/include/asm-generic/ioctls.h:
 
 /usr/include/aarch64-linux-gnu/bits/dirent.h:
-
-/root/soft/redteam-si/src/recon/openosint.h:
-
-/usr/include/pwd.h:
 
 /usr/include/aarch64-linux-gnu/bits/pthreadtypes.h:
 
@@ -5129,10 +5132,6 @@ CMakeFiles/redteam.dir/src/ai_agents/agent.c.o:
 /usr/include/linux/sockios.h:
 
 /usr/include/aarch64-linux-gnu/bits/ss_flags.h:
-
-/lib/aarch64-linux-gnu/libcrypto.so:
-
-/root/soft/redteam-si/src/intel/intel.h:
 
 /usr/include/linux/limits.h:
 
@@ -5311,6 +5310,10 @@ CMakeFiles/redteam.dir/src/cli/commands.c.o:
 /usr/include/aarch64-linux-gnu/bits/socket_type.h:
 
 /root/soft/redteam-si/src/core/logger.c:
+
+/usr/include/pwd.h:
+
+/root/soft/redteam-si/src/recon/openosint.h:
 
 /usr/include/aarch64-linux-gnu/bits/thread-shared-types.h:
 

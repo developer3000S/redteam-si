@@ -2,6 +2,9 @@
 #include "utils.h"
 #include "redteam.h"
 #include "config.h"
+#include "recon/openosint.h"
+#include "offensive/attacks.h"
+#include "core/logger.h"
 #include <stdio.h>
 #include <string.h>
 #include <time.h>
@@ -64,10 +67,19 @@ void handle_recon(const rt_cli_args_t* args) {
     printf("  режим: %s\n", args->mode[0] ? args->mode : "fast");
     printf("  цели: %s\n", args->target[0] ? args->target : "все известные");
     printf("  scope: %s\n", args->scope[0] ? args->scope : "*");
-    printf("\n  Модули разведки:\n");
-    printf("    • OpenOSINT (19 инструментов) - Заглушка\n");
-    printf("    • Reize (разведка) - Заглушка\n");
-    printf("    • Nmap - Заглушка\n");
+
+    if (args->target[0]) {
+        rt_logger_log(RT_LOG_INFO, "recon", "handle_recon", "Запуск openosint на %s", args->target);
+        int rc = openosint_run(args->target, 0, args->scope[0] ? args->scope : "*", 0);
+        if (rc == 0) {
+            printf("\n✅ Разведка успешно завершена\n");
+        } else {
+            printf("\n⚠️ Ошибка в ходе разведки\n");
+        }
+    } else {
+        printf("\n⚠️ Цель не указана\n");
+    }
+
     printf("\n✅ ЗАПУСК ЗАВЕРШЕН\n\n");
 }
 
@@ -75,12 +87,21 @@ void handle_attack(const rt_cli_args_t* args) {
     print_banner();
     printf("\n🔥 ЗАПУСК ОФЕНСИВНЫХ ОПЕРАЦИЙ\n");
     printf("  target: %s\n", args->target[0] ? args->target : "не указан");
-    if (args->schedule) {
-        printf("  tool: включен\n");
+    const char* tool = args->mode[0] ? args->mode : "nmap";
+    printf("  tool: %s\n", tool);
+
+    if (args->target[0]) {
+        rt_logger_log(RT_LOG_INFO, "offensive", "handle_attack", "Запуск %s на %s", tool, args->target);
+        int rc = run_attack_tool(tool, args->target, NULL);
+        if (rc == 0) {
+            printf("\n✅ Атака успешно завершена\n");
+        } else {
+            printf("\n⚠️ Ошибка в ходе атаки\n");
+        }
+    } else {
+        printf("\n⚠️ Цель не указана\n");
     }
-    if (args->reset) {
-        printf("  vectors: %s\n", args->reset ? "все" : "нет");
-    }
+
     printf("\n✅ ЗАПУСК ЗАВЕРШЕН\n\n");
 }
 

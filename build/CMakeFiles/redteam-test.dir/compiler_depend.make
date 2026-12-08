@@ -5,8 +5,11 @@ CMakeFiles/redteam-test.dir/src/cli/commands.c.o: /root/soft/redteam-si/src/cli/
   /root/soft/redteam-si/src/cli/commands.h \
   /root/soft/redteam-si/src/cli/parser.h \
   /root/soft/redteam-si/src/core/config.h \
+  /root/soft/redteam-si/src/core/logger.h \
   /root/soft/redteam-si/src/core/redteam.h \
   /root/soft/redteam-si/src/core/utils.h \
+  /root/soft/redteam-si/src/offensive/attacks.h \
+  /root/soft/redteam-si/src/recon/openosint.h \
   /usr/include/aarch64-linux-gnu/bits/atomic_wide_counter.h \
   /usr/include/aarch64-linux-gnu/bits/byteswap.h \
   /usr/include/aarch64-linux-gnu/bits/cloexec.h \
@@ -802,23 +805,21 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/asm-generic/errno.h:
 
+/usr/include/asm-generic/bitsperlong.h:
+
 /usr/include/aarch64-linux-gnu/bits/sockaddr.h:
 
 /usr/lib/gcc/aarch64-linux-gnu/16/crtbeginS.o:
 
 /usr/include/aarch64-linux-gnu/bits/sigthread.h:
 
-/usr/include/aarch64-linux-gnu/bits/cloexec.h:
-
 /root/soft/redteam-si/src/core/utils.h:
+
+/usr/include/aarch64-linux-gnu/bits/cloexec.h:
 
 /usr/lib/linux/uapi/arm64/asm/bitsperlong.h:
 
 /usr/include/aarch64-linux-gnu/bits/siginfo-consts.h:
-
-/usr/include/aarch64-linux-gnu/bits/ss_flags.h:
-
-/usr/include/aarch64-linux-gnu/bits/procfs-prregset.h:
 
 /usr/include/aarch64-linux-gnu/bits/sigstack.h:
 
@@ -832,6 +833,12 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/siginfo-arch.h:
 
+/usr/include/asm-generic/types.h:
+
+/usr/include/asm-generic/errno-base.h:
+
+/usr/include/aarch64-linux-gnu/bits/wordsize.h:
+
 /usr/include/aarch64-linux-gnu/bits/sigcontext.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/__sigval_t.h:
@@ -841,6 +848,10 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 /usr/lib/linux/uapi/arm64/asm/posix_types.h:
 
 /usr/include/aarch64-linux-gnu/bits/sigaction.h:
+
+/usr/include/aarch64-linux-gnu/bits/procfs-prregset.h:
+
+/usr/include/aarch64-linux-gnu/bits/ss_flags.h:
 
 /usr/include/aarch64-linux-gnu/bits/procfs-id.h:
 
@@ -862,35 +873,19 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/netdb.h:
 
-/root/soft/redteam-si/src/cli/parser.h:
-
-/usr/include/features-time64.h:
-
-/usr/include/aarch64-linux-gnu/bits/sigstksz.h:
-
-/usr/include/strings.h:
-
-/usr/include/aarch64-linux-gnu/sys/socket.h:
-
-/usr/include/aarch64-linux-gnu/bits/signum-generic.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/clockid_t.h:
-
-/usr/lib/aarch64-linux-gnu/crtn.o:
-
-/usr/include/aarch64-linux-gnu/bits/posix2_lim.h:
-
-/usr/include/json-c/printbuf.h:
-
-/usr/include/aarch64-linux-gnu/bits/confname.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h:
+/usr/include/aarch64-linux-gnu/bits/libc-header-start.h:
 
 /usr/include/endian.h:
 
 /usr/include/aarch64-linux-gnu/bits/procfs-extra.h:
 
 /usr/include/aarch64-linux-gnu/bits/atomic_wide_counter.h:
+
+/usr/include/json-c/printbuf.h:
+
+/usr/include/aarch64-linux-gnu/bits/confname.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /usr/include/aarch64-linux-gnu/bits/sigevent-consts.h:
 
@@ -908,9 +903,43 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /root/soft/redteam-si/src/core/redteam.h:
 
+/usr/include/features-time64.h:
+
+/usr/include/aarch64-linux-gnu/bits/sigstksz.h:
+
+/usr/include/strings.h:
+
+/usr/include/aarch64-linux-gnu/sys/socket.h:
+
+/usr/include/aarch64-linux-gnu/bits/signum-generic.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/clockid_t.h:
+
+/usr/lib/aarch64-linux-gnu/crtn.o:
+
+/usr/include/aarch64-linux-gnu/bits/posix2_lim.h:
+
+/root/soft/redteam-si/src/recon/openosint.h:
+
 /usr/include/aarch64-linux-gnu/bits/types/struct_iovec.h:
 
 /usr/include/aarch64-linux-gnu/bits/getopt_core.h:
+
+/root/soft/redteam-si/src/cli/parser.h:
+
+/usr/include/ctype.h:
+
+/usr/include/aarch64-linux-gnu/bits/endianness.h:
+
+/usr/include/aarch64-linux-gnu/bits/local_lim.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/__mbstate_t.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/struct_statx_timestamp.h:
+
+/usr/include/aarch64-linux-gnu/bits/environments.h:
+
+/root/soft/redteam-si/src/offensive/attacks.h:
 
 /root/soft/redteam-si/src/cli/commands.c:
 
@@ -920,11 +949,7 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/types/__locale_t.h:
 
-/usr/include/aarch64-linux-gnu/bits/types/struct_statx_timestamp.h:
-
-/usr/include/aarch64-linux-gnu/bits/environments.h:
-
-/usr/include/aarch64-linux-gnu/bits/libc-header-start.h:
+/root/soft/redteam-si/src/core/logger.h:
 
 /usr/include/aarch64-linux-gnu/bits/in.h:
 
@@ -933,8 +958,6 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 /usr/include/aarch64-linux-gnu/bits/ioctls.h:
 
 /usr/include/aarch64-linux-gnu/sys/cdefs.h:
-
-/usr/include/aarch64-linux-gnu/bits/stat.h:
 
 /usr/include/aarch64-linux-gnu/bits/statx.h:
 
@@ -962,13 +985,7 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/pthreadtypes-arch.h:
 
-/usr/include/ctype.h:
-
-/usr/include/aarch64-linux-gnu/bits/endianness.h:
-
-/usr/include/aarch64-linux-gnu/bits/local_lim.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/__mbstate_t.h:
+/usr/include/aarch64-linux-gnu/bits/stat.h:
 
 /usr/include/aarch64-linux-gnu/bits/pthread_stack_min-dynamic.h:
 
@@ -994,9 +1011,9 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/time.h:
 
-/usr/include/aarch64-linux-gnu/bits/select.h:
-
 /usr/include/arpa/inet.h:
+
+/usr/include/aarch64-linux-gnu/bits/select.h:
 
 /usr/include/aarch64-linux-gnu/bits/timesize.h:
 
@@ -1062,12 +1079,6 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/include/aarch64-linux-gnu/bits/types/stack_t.h:
 
-/usr/include/asm-generic/types.h:
-
-/usr/include/aarch64-linux-gnu/bits/wordsize.h:
-
-/usr/include/asm-generic/errno-base.h:
-
 /usr/include/aarch64-linux-gnu/bits/types/struct_FILE.h:
 
 /usr/lib/gcc/aarch64-linux-gnu/16/libatomic.so:
@@ -1118,9 +1129,9 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 
 /usr/lib/aarch64-linux-gnu/libc_nonshared.a:
 
-/usr/include/aarch64-linux-gnu/bits/endian.h:
-
 /usr/include/aarch64-linux-gnu/bits/socket.h:
+
+/usr/include/aarch64-linux-gnu/bits/endian.h:
 
 /usr/include/aarch64-linux-gnu/sys/time.h:
 
@@ -1133,5 +1144,3 @@ CMakeFiles/redteam-test.dir/src/core/config.c.o:
 /usr/include/aarch64-linux-gnu/bits/time64.h:
 
 /usr/include/alloca.h:
-
-/usr/include/asm-generic/bitsperlong.h:
