@@ -114,10 +114,38 @@ CMakeFiles/redteam-test.dir/src/core/config.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/core/config.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/core/config.c -o CMakeFiles/redteam-test.dir/src/core/config.c.s
 
+CMakeFiles/redteam-test.dir/src/core/logger.c.o: CMakeFiles/redteam-test.dir/flags.make
+CMakeFiles/redteam-test.dir/src/core/logger.c.o: /root/soft/redteam-si/src/core/logger.c
+CMakeFiles/redteam-test.dir/src/core/logger.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/redteam-test.dir/src/core/logger.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/core/logger.c.o -MF CMakeFiles/redteam-test.dir/src/core/logger.c.o.d -o CMakeFiles/redteam-test.dir/src/core/logger.c.o -c /root/soft/redteam-si/src/core/logger.c
+
+CMakeFiles/redteam-test.dir/src/core/logger.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/redteam-test.dir/src/core/logger.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/soft/redteam-si/src/core/logger.c > CMakeFiles/redteam-test.dir/src/core/logger.c.i
+
+CMakeFiles/redteam-test.dir/src/core/logger.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/core/logger.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/core/logger.c -o CMakeFiles/redteam-test.dir/src/core/logger.c.s
+
+CMakeFiles/redteam-test.dir/src/cli/parser.c.o: CMakeFiles/redteam-test.dir/flags.make
+CMakeFiles/redteam-test.dir/src/cli/parser.c.o: /root/soft/redteam-si/src/cli/parser.c
+CMakeFiles/redteam-test.dir/src/cli/parser.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/redteam-test.dir/src/cli/parser.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/cli/parser.c.o -MF CMakeFiles/redteam-test.dir/src/cli/parser.c.o.d -o CMakeFiles/redteam-test.dir/src/cli/parser.c.o -c /root/soft/redteam-si/src/cli/parser.c
+
+CMakeFiles/redteam-test.dir/src/cli/parser.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/redteam-test.dir/src/cli/parser.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/soft/redteam-si/src/cli/parser.c > CMakeFiles/redteam-test.dir/src/cli/parser.c.i
+
+CMakeFiles/redteam-test.dir/src/cli/parser.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/cli/parser.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/cli/parser.c -o CMakeFiles/redteam-test.dir/src/cli/parser.c.s
+
 CMakeFiles/redteam-test.dir/src/cli/commands.c.o: CMakeFiles/redteam-test.dir/flags.make
 CMakeFiles/redteam-test.dir/src/cli/commands.c.o: /root/soft/redteam-si/src/cli/commands.c
 CMakeFiles/redteam-test.dir/src/cli/commands.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/redteam-test.dir/src/cli/commands.c.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/redteam-test.dir/src/cli/commands.c.o"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/cli/commands.c.o -MF CMakeFiles/redteam-test.dir/src/cli/commands.c.o.d -o CMakeFiles/redteam-test.dir/src/cli/commands.c.o -c /root/soft/redteam-si/src/cli/commands.c
 
 CMakeFiles/redteam-test.dir/src/cli/commands.c.i: cmake_force
@@ -128,12 +156,59 @@ CMakeFiles/redteam-test.dir/src/cli/commands.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/cli/commands.c.s"
 	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/cli/commands.c -o CMakeFiles/redteam-test.dir/src/cli/commands.c.s
 
+CMakeFiles/redteam-test.dir/src/recon/openosint.c.o: CMakeFiles/redteam-test.dir/flags.make
+CMakeFiles/redteam-test.dir/src/recon/openosint.c.o: /root/soft/redteam-si/src/recon/openosint.c
+CMakeFiles/redteam-test.dir/src/recon/openosint.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/redteam-test.dir/src/recon/openosint.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/recon/openosint.c.o -MF CMakeFiles/redteam-test.dir/src/recon/openosint.c.o.d -o CMakeFiles/redteam-test.dir/src/recon/openosint.c.o -c /root/soft/redteam-si/src/recon/openosint.c
+
+CMakeFiles/redteam-test.dir/src/recon/openosint.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/redteam-test.dir/src/recon/openosint.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/soft/redteam-si/src/recon/openosint.c > CMakeFiles/redteam-test.dir/src/recon/openosint.c.i
+
+CMakeFiles/redteam-test.dir/src/recon/openosint.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/recon/openosint.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/recon/openosint.c -o CMakeFiles/redteam-test.dir/src/recon/openosint.c.s
+
+CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o: CMakeFiles/redteam-test.dir/flags.make
+CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o: /root/soft/redteam-si/src/offensive/attacks.c
+CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o -MF CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o.d -o CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o -c /root/soft/redteam-si/src/offensive/attacks.c
+
+CMakeFiles/redteam-test.dir/src/offensive/attacks.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/redteam-test.dir/src/offensive/attacks.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/soft/redteam-si/src/offensive/attacks.c > CMakeFiles/redteam-test.dir/src/offensive/attacks.c.i
+
+CMakeFiles/redteam-test.dir/src/offensive/attacks.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/offensive/attacks.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/offensive/attacks.c -o CMakeFiles/redteam-test.dir/src/offensive/attacks.c.s
+
+CMakeFiles/redteam-test.dir/src/platform/platform.c.o: CMakeFiles/redteam-test.dir/flags.make
+CMakeFiles/redteam-test.dir/src/platform/platform.c.o: /root/soft/redteam-si/src/platform/platform.c
+CMakeFiles/redteam-test.dir/src/platform/platform.c.o: CMakeFiles/redteam-test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/redteam-test.dir/src/platform/platform.c.o"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/redteam-test.dir/src/platform/platform.c.o -MF CMakeFiles/redteam-test.dir/src/platform/platform.c.o.d -o CMakeFiles/redteam-test.dir/src/platform/platform.c.o -c /root/soft/redteam-si/src/platform/platform.c
+
+CMakeFiles/redteam-test.dir/src/platform/platform.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/redteam-test.dir/src/platform/platform.c.i"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /root/soft/redteam-si/src/platform/platform.c > CMakeFiles/redteam-test.dir/src/platform/platform.c.i
+
+CMakeFiles/redteam-test.dir/src/platform/platform.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/redteam-test.dir/src/platform/platform.c.s"
+	/usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /root/soft/redteam-si/src/platform/platform.c -o CMakeFiles/redteam-test.dir/src/platform/platform.c.s
+
 # Object files for target redteam-test
 redteam__test_OBJECTS = \
 "CMakeFiles/redteam-test.dir/tests/test_utils.c.o" \
 "CMakeFiles/redteam-test.dir/src/core/utils.c.o" \
 "CMakeFiles/redteam-test.dir/src/core/config.c.o" \
-"CMakeFiles/redteam-test.dir/src/cli/commands.c.o"
+"CMakeFiles/redteam-test.dir/src/core/logger.c.o" \
+"CMakeFiles/redteam-test.dir/src/cli/parser.c.o" \
+"CMakeFiles/redteam-test.dir/src/cli/commands.c.o" \
+"CMakeFiles/redteam-test.dir/src/recon/openosint.c.o" \
+"CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o" \
+"CMakeFiles/redteam-test.dir/src/platform/platform.c.o"
 
 # External object files for target redteam-test
 redteam__test_EXTERNAL_OBJECTS =
@@ -141,12 +216,17 @@ redteam__test_EXTERNAL_OBJECTS =
 redteam-test: CMakeFiles/redteam-test.dir/tests/test_utils.c.o
 redteam-test: CMakeFiles/redteam-test.dir/src/core/utils.c.o
 redteam-test: CMakeFiles/redteam-test.dir/src/core/config.c.o
+redteam-test: CMakeFiles/redteam-test.dir/src/core/logger.c.o
+redteam-test: CMakeFiles/redteam-test.dir/src/cli/parser.c.o
 redteam-test: CMakeFiles/redteam-test.dir/src/cli/commands.c.o
+redteam-test: CMakeFiles/redteam-test.dir/src/recon/openosint.c.o
+redteam-test: CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o
+redteam-test: CMakeFiles/redteam-test.dir/src/platform/platform.c.o
 redteam-test: CMakeFiles/redteam-test.dir/build.make
 redteam-test: CMakeFiles/redteam-test.dir/compiler_depend.ts
 redteam-test: /lib/aarch64-linux-gnu/libcrypto.so
 redteam-test: CMakeFiles/redteam-test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking C executable redteam-test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/root/soft/redteam-si/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking C executable redteam-test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/redteam-test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

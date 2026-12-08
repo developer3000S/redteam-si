@@ -122,7 +122,12 @@ if(BUILD_TESTING)
         tests/test_utils.c
         src/core/utils.c
         src/core/config.c
+        src/core/logger.c
+        src/cli/parser.c
         src/cli/commands.c
+        src/recon/openosint.c
+        src/offensive/attacks.c
+        src/platform/platform.c
     )
     target_link_libraries(redteam-test
         ${LIBYAML_LIBRARIES}

@@ -181,8 +181,38 @@
 },
 {
   "directory": "/root/soft/redteam-si/build",
+  "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/core/logger.c.o -c /root/soft/redteam-si/src/core/logger.c",
+  "file": "/root/soft/redteam-si/src/core/logger.c",
+  "output": "CMakeFiles/redteam-test.dir/src/core/logger.c.o"
+},
+{
+  "directory": "/root/soft/redteam-si/build",
+  "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/cli/parser.c.o -c /root/soft/redteam-si/src/cli/parser.c",
+  "file": "/root/soft/redteam-si/src/cli/parser.c",
+  "output": "CMakeFiles/redteam-test.dir/src/cli/parser.c.o"
+},
+{
+  "directory": "/root/soft/redteam-si/build",
   "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/cli/commands.c.o -c /root/soft/redteam-si/src/cli/commands.c",
   "file": "/root/soft/redteam-si/src/cli/commands.c",
   "output": "CMakeFiles/redteam-test.dir/src/cli/commands.c.o"
+},
+{
+  "directory": "/root/soft/redteam-si/build",
+  "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/recon/openosint.c.o -c /root/soft/redteam-si/src/recon/openosint.c",
+  "file": "/root/soft/redteam-si/src/recon/openosint.c",
+  "output": "CMakeFiles/redteam-test.dir/src/recon/openosint.c.o"
+},
+{
+  "directory": "/root/soft/redteam-si/build",
+  "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o -c /root/soft/redteam-si/src/offensive/attacks.c",
+  "file": "/root/soft/redteam-si/src/offensive/attacks.c",
+  "output": "CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o"
+},
+{
+  "directory": "/root/soft/redteam-si/build",
+  "command": "/usr/bin/cc  -I/root/soft/redteam-si/src/core -I/root/soft/redteam-si/src -I/root/soft/redteam-si/src/cli -I/root/soft/redteam-si/src/platform -I/usr/include/json-c -I/usr/include/mit-krb5 -std=gnu11 -Wno-unused-parameter -o CMakeFiles/redteam-test.dir/src/platform/platform.c.o -c /root/soft/redteam-si/src/platform/platform.c",
+  "file": "/root/soft/redteam-si/src/platform/platform.c",
+  "output": "CMakeFiles/redteam-test.dir/src/platform/platform.c.o"
 }
 ]

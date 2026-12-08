@@ -391,7 +391,11 @@ char* rt_string_trim(char* str) {
     // Удаление ведущих пробелов
     char* start = str;
     while (isspace(*start)) start++;
-    if (*start == '\0') return start;
+    if (*start == '\0') {
+        // Все пробелы - делаем пустой строкой
+        str[0] = '\0';
+        return str;
+    }
     // Удаление хвостовых пробелов
     char* end = start + strlen(start) - 1;
     while (end > start && isspace(*end)) end--;
@@ -443,7 +447,7 @@ int rt_array_add(char** arr, int* count, int* capacity, const char* val) {
         if (new_arr == NULL) return -1;
         arr = new_arr;
     }
-    arr[*count++] = strdup(val);
+    arr[(*count)++] = strdup(val);
     return 0;
 }
 

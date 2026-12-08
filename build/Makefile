@@ -442,6 +442,7 @@ src/cli/parser.o: src/cli/parser.c.o
 # target to build an object file
 src/cli/parser.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/cli/parser.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/cli/parser.c.o
 .PHONY : src/cli/parser.c.o
 
 src/cli/parser.i: src/cli/parser.c.i
@@ -450,6 +451,7 @@ src/cli/parser.i: src/cli/parser.c.i
 # target to preprocess a source file
 src/cli/parser.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/cli/parser.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/cli/parser.c.i
 .PHONY : src/cli/parser.c.i
 
 src/cli/parser.s: src/cli/parser.c.s
@@ -458,6 +460,7 @@ src/cli/parser.s: src/cli/parser.c.s
 # target to generate assembly for a file
 src/cli/parser.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/cli/parser.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/cli/parser.c.s
 .PHONY : src/cli/parser.c.s
 
 src/core/config.o: src/core/config.c.o
@@ -493,6 +496,7 @@ src/core/logger.o: src/core/logger.c.o
 # target to build an object file
 src/core/logger.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/core/logger.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/core/logger.c.o
 .PHONY : src/core/logger.c.o
 
 src/core/logger.i: src/core/logger.c.i
@@ -501,6 +505,7 @@ src/core/logger.i: src/core/logger.c.i
 # target to preprocess a source file
 src/core/logger.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/core/logger.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/core/logger.c.i
 .PHONY : src/core/logger.c.i
 
 src/core/logger.s: src/core/logger.c.s
@@ -509,6 +514,7 @@ src/core/logger.s: src/core/logger.c.s
 # target to generate assembly for a file
 src/core/logger.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/core/logger.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/core/logger.c.s
 .PHONY : src/core/logger.c.s
 
 src/core/redteam.o: src/core/redteam.c.o
@@ -688,6 +694,7 @@ src/offensive/attacks.o: src/offensive/attacks.c.o
 # target to build an object file
 src/offensive/attacks.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/offensive/attacks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/offensive/attacks.c.o
 .PHONY : src/offensive/attacks.c.o
 
 src/offensive/attacks.i: src/offensive/attacks.c.i
@@ -696,6 +703,7 @@ src/offensive/attacks.i: src/offensive/attacks.c.i
 # target to preprocess a source file
 src/offensive/attacks.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/offensive/attacks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/offensive/attacks.c.i
 .PHONY : src/offensive/attacks.c.i
 
 src/offensive/attacks.s: src/offensive/attacks.c.s
@@ -704,6 +712,7 @@ src/offensive/attacks.s: src/offensive/attacks.c.s
 # target to generate assembly for a file
 src/offensive/attacks.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/offensive/attacks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/offensive/attacks.c.s
 .PHONY : src/offensive/attacks.c.s
 
 src/platform/platform.o: src/platform/platform.c.o
@@ -712,6 +721,7 @@ src/platform/platform.o: src/platform/platform.c.o
 # target to build an object file
 src/platform/platform.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/platform/platform.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/platform/platform.c.o
 .PHONY : src/platform/platform.c.o
 
 src/platform/platform.i: src/platform/platform.c.i
@@ -720,6 +730,7 @@ src/platform/platform.i: src/platform/platform.c.i
 # target to preprocess a source file
 src/platform/platform.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/platform/platform.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/platform/platform.c.i
 .PHONY : src/platform/platform.c.i
 
 src/platform/platform.s: src/platform/platform.c.s
@@ -728,6 +739,7 @@ src/platform/platform.s: src/platform/platform.c.s
 # target to generate assembly for a file
 src/platform/platform.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/platform/platform.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/platform/platform.c.s
 .PHONY : src/platform/platform.c.s
 
 src/post_exploit/forensic.o: src/post_exploit/forensic.c.o
@@ -808,6 +820,7 @@ src/recon/openosint.o: src/recon/openosint.c.o
 # target to build an object file
 src/recon/openosint.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/recon/openosint.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/recon/openosint.c.o
 .PHONY : src/recon/openosint.c.o
 
 src/recon/openosint.i: src/recon/openosint.c.i
@@ -816,6 +829,7 @@ src/recon/openosint.i: src/recon/openosint.c.i
 # target to preprocess a source file
 src/recon/openosint.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/recon/openosint.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/recon/openosint.c.i
 .PHONY : src/recon/openosint.c.i
 
 src/recon/openosint.s: src/recon/openosint.c.s
@@ -824,6 +838,7 @@ src/recon/openosint.s: src/recon/openosint.c.s
 # target to generate assembly for a file
 src/recon/openosint.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam.dir/build.make CMakeFiles/redteam.dir/src/recon/openosint.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/redteam-test.dir/build.make CMakeFiles/redteam-test.dir/src/recon/openosint.c.s
 .PHONY : src/recon/openosint.c.s
 
 src/recon/reize.o: src/recon/reize.c.o
