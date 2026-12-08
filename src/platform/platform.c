@@ -1,7 +1,10 @@
 #include "platform.h"
-#include <sys/stat.h>
+#include <stdlib.h>
+#include <stdio.h>
 #include <string.h>
 #include <unistd.h>
+#include <limits.h>
+#include <sys/stat.h>
 
 int rt_platform_get_os_type() {
 #if defined(__linux__)

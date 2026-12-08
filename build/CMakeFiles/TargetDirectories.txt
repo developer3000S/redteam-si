@@ -1,0 +1,11 @@
+/root/soft/redteam-si/build/CMakeFiles/redteam.dir
+/root/soft/redteam-si/build/CMakeFiles/redteam-test.dir
+/root/soft/redteam-si/build/CMakeFiles/package.dir
+/root/soft/redteam-si/build/CMakeFiles/package_source.dir
+/root/soft/redteam-si/build/CMakeFiles/test.dir
+/root/soft/redteam-si/build/CMakeFiles/edit_cache.dir
+/root/soft/redteam-si/build/CMakeFiles/rebuild_cache.dir
+/root/soft/redteam-si/build/CMakeFiles/list_install_components.dir
+/root/soft/redteam-si/build/CMakeFiles/install.dir
+/root/soft/redteam-si/build/CMakeFiles/install/local.dir
+/root/soft/redteam-si/build/CMakeFiles/install/strip.dir

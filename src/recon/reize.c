@@ -2,6 +2,7 @@
 #include "../core/logger.h"
 #include <stdlib.h>
 #include <string.h>
+#include <json-c/json.h>
 
 // Глобальные данные результатов
 static reize_result_t* g_reize_results = NULL;

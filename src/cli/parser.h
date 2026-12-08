@@ -1,6 +1,7 @@
 #ifndef REDTEAM_PARSER_H
 #define REDTEAM_PARSER_H
 
+#include "config.h"
 #include "redteam.h"
 #include <stddef.h>
 
@@ -25,30 +26,11 @@ typedef struct rt_cli_arg {
     rt_arg_type_t type;
     int required;
     void* default_value;
-    union {
-        // Для выбора
-        struct {
-            const rt_choice_option_t* options;
-            size_t option_count;
-        } choices;
-    } extra;
+    const char* description; // Описание аргумента
+    // Для ARG_CHOICE:
+    const rt_choice_option_t* options; // Варианты выбора
+    size_t option_count;     // Количество вариантов
 } rt_cli_arg_t;
-
-// Структура команды
-typedef struct rt_cli_command {
-    const char* name;
-    const char* description;
-    const rt_cli_arg_t* args;
-    size_t arg_count;
-    void (*handler)(struct rt_cli_context*, const struct rt_cli_args*);
-} rt_cli_command_t;
-
-// Структура контекста парсера
-typedef struct rt_cli_context {
-    int verbose;
-    char config_path[PATH_MAX];
-    rt_config_t* config;
-} rt_cli_context_t;
 
 // Структура аргументов команды
 typedef struct rt_cli_args {
@@ -66,6 +48,22 @@ typedef struct rt_cli_args {
     int verbose;
     // Для других аргументов можно добавить больше полей
 } rt_cli_args_t;
+
+// Структура команды
+typedef struct rt_cli_command {
+    const char* name;
+    const char* description;
+    const rt_cli_arg_t* args;
+    size_t arg_count;
+    void (*handler)(const rt_cli_args_t* args);
+} rt_cli_command_t;
+
+// Структура контекста парсера
+typedef struct rt_cli_context {
+    int verbose;
+    char config_path[PATH_MAX];
+    rt_config_t* config;
+} rt_cli_context_t;
 
 // Функции парсера
 int rt_parser_init(rt_cli_context_t* ctx);

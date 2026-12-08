@@ -1,7 +1,10 @@
+#define _GNU_SOURCE
 #include "utils.h"
 #include <openssl/md5.h>
 #include <openssl/sha.h>
 #include <arpa/inet.h>
+#include <unistd.h>
+#include <ctype.h>
 #include <netdb.h>
 #include <stdlib.h>
 #include <stdio.h>
@@ -9,6 +12,7 @@
 #include <unistd.h>
 #include <sys/stat.h>
 #include <string.h>
+#include <libgen.h>
 #include <errno.h>
 
 // Валидация IP-адреса (IPv4)
@@ -49,9 +53,9 @@ char* rt_ip_ntoa(struct sockaddr* addr, char* buf, size_t len) {
     if (addr == NULL || buf == NULL || len == 0) return NULL;
     switch (addr->sa_family) {
         case AF_INET:
-            return inet_ntop(AF_INET, &(((struct sockaddr_in*)addr)->sin_addr), buf, len);
+            return (char *)inet_ntop(AF_INET, &(((struct sockaddr_in*)addr)->sin_addr), buf, len);
         case AF_INET6:
-            return inet_ntop(AF_INET6, &(((struct sockaddr_in6*)addr)->sin6_addr), buf, len);
+            return (char *)inet_ntop(AF_INET6, &(((struct sockaddr_in6*)addr)->sin6_addr), buf, len);
         default:
             return NULL;
     }

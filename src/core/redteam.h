@@ -23,7 +23,7 @@
 #include <netdb.h>
 #include <arpa/inet.h>
 #include <netinet/in.h>
-#include <ソケット.h>
+#include <sys/socket.h>
 
 // Версия системы
 #define REDTEAM_VERSION "1.0.0"

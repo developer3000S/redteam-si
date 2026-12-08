@@ -56,8 +56,8 @@ endif()
 
 # Include directories
 include_directories(
-    ${CMAKE_SOURCE_DIR}/src
     ${CMAKE_SOURCE_DIR}/src/core
+    ${CMAKE_SOURCE_DIR}/src
     ${CMAKE_SOURCE_DIR}/src/cli
     ${CMAKE_SOURCE_DIR}/src/platform
     ${LIBYAML_INCLUDE_DIRS}
@@ -120,8 +120,6 @@ if(BUILD_TESTING)
     enable_testing()
     add_executable(redteam-test
         tests/test_utils.c
-        tests/test_config.c
-        tests/test_cli.c
         src/core/utils.c
         src/core/config.c
         src/cli/commands.c

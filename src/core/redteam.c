@@ -11,7 +11,7 @@
 // Глобальные структуры
 static rt_session_t* active_sessions = NULL;
 static rt_config_t* global_config = NULL;
-static char* evidence_root = NULL;
+static char evidence_root[PATH_MAX] = {0};
 
 // Инициализация системы
 int rt_init(int argc, char** argv, int verbosity) {
@@ -333,12 +333,6 @@ int rt_check_egress(const char* destination) {
     // TODO: Использовать config.egress_allowlist
     // Проверка DNS whitelist и запрещенных портов
     return 0;
-}
-
-// Утилиты ядра
-int rt_is_valid_ip(const char* ip) {
-    struct sockaddr_in sa;
-    return inet_pton(AF_INET, ip, &(sa.sin_addr)) > 0;
 }
 
 // Очистка доказательств

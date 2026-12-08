@@ -108,7 +108,7 @@ void print_colored(const char *text, const char *color);
 /**
  * @brief Print banner to console
  */
-void print_banner(const char *version);
+void print_banner(void);
 
 /**
  * @brief Parse string into integer array (comma-separated)
