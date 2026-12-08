@@ -38,6 +38,7 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(LIBYAML yaml-0.1)
 pkg_check_modules(JSON-C json-c)
 pkg_check_modules(LIBCURL libcurl)
+find_package(OpenSSL REQUIRED)
 
 if(NOT LIBYAML_FOUND)
     message(FATAL_ERROR "Install libyaml-dev (Debian) or libyaml-devel (RHEL)")
@@ -56,37 +57,33 @@ endif()
 # Include directories
 include_directories(
     ${CMAKE_SOURCE_DIR}/src
-    ${CMAKE_SOURCE_DIR}/src/linux
-    ${CMAKE_SOURCE_DIR}/src/win
-    ${CMAKE_SOURCE_DIR}/src/macos
+    ${CMAKE_SOURCE_DIR}/src/core
+    ${CMAKE_SOURCE_DIR}/src/cli
+    ${CMAKE_SOURCE_DIR}/src/platform
     ${LIBYAML_INCLUDE_DIRS}
     ${JSON-C_INCLUDE_DIRS}
     ${LIBCURL_INCLUDE_DIRS}
 )
 
-# Source files (core library)
-set(REDTEAM_SOURCES
-    src/utils.c
-    src/network.c
-    src/config.c
-    src/cli.c
-    src/main.c
-    ${CMAKE_SOURCE_DIR}/src/linux/linux_api.c
-    ${CMAKE_SOURCE_DIR}/src/win/win_api.c
-    ${CMAKE_SOURCE_DIR}/src/macos/macos_api.c
+# Source files - recursively collect all .c and .h files
+file(GLOB REDTEAM_SOURCES
+    ${CMAKE_SOURCE_DIR}/src/core/*.c
+    ${CMAKE_SOURCE_DIR}/src/cli/*.c
+    ${CMAKE_SOURCE_DIR}/src/platform/*.c
+    ${CMAKE_SOURCE_DIR}/src/recon/*.c
+    ${CMAKE_SOURCE_DIR}/src/offensive/*.c
+    ${CMAKE_SOURCE_DIR}/src/vuln_mgmt/*.c
+    ${CMAKE_SOURCE_DIR}/src/ai_agents/*.c
+    ${CMAKE_SOURCE_DIR}/src/infra/*.c
+    ${CMAKE_SOURCE_DIR}/src/intel/*.c
+    ${CMAKE_SOURCE_DIR}/src/post_exploit/*.c
+    ${CMAKE_SOURCE_DIR}/src/agent_tools/*.c
 )
 
-# Platform-specific source files conditionally
-if(WIN32)
-    # Windows-specific sources
-elseif(APPLE)
-    # macOS-specific sources
-else()
-    # Linux sources - they are already included
-endif()
-
 # Create main executable
-add_executable(redteam ${REDTEAM_SOURCES})
+add_executable(redteam
+    ${REDTEAM_SOURCES}
+)
 
 target_include_directories(redteam PRIVATE
     ${CMAKE_SOURCE_DIR}/src
@@ -97,6 +94,8 @@ target_link_libraries(redteam
     ${JSON-C_LIBRARIES}
     ${LIBCURL_LIBRARIES}
     ${PLATFORM_LIBS}
+    OpenSSL::Crypto
+    OpenSSL::SSL
 )
 
 # Compiler flags
@@ -123,14 +122,16 @@ if(BUILD_TESTING)
         tests/test_utils.c
         tests/test_config.c
         tests/test_cli.c
-        src/utils.c
-        src/config.c
-        src/cli.c
+        src/core/utils.c
+        src/core/config.c
+        src/cli/commands.c
     )
     target_link_libraries(redteam-test
         ${LIBYAML_LIBRARIES}
         ${JSON-C_LIBRARIES}
+        ${LIBCURL_LIBRARIES}
         ${PLATFORM_LIBS}
+        OpenSSL::Crypto
     )
     target_compile_options(redteam-test PRIVATE -Wno-unused-parameter)
     add_test(NAME redteam-test COMMAND redteam-test)
@@ -144,3 +145,15 @@ set(CPACK_PACKAGE_VENDOR "Red Team")
 set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "RED TEAM PLATFORM - C Implementation")
 set(CPACK_DEBIAN_PACKAGE_DEPENDS "libyaml-dev, libjson-c-dev, libcurl4-openssl-dev")
 set(CPACK_RPM_PACKAGE_REQUIRES "yaml-devel, json-c-devel, curl-devel")
+
+# Print configuration summary
+message(STATUS "Red Team Platform (C) Configuration Summary:")
+message(STATUS "  Version: ${PROJECT_VERSION}")
+message(STATUS "  Compiler: ${CMAKE_C_COMPILER}")
+message(STATUS "  CMake version: ${CMAKE_VERSION}")
+message(STATUS "  Target: ${CMAKE_SYSTEM_NAME}")
+message(STATUS "  Found libraries:")
+message(STATUS "    libyaml: ${LIBYAML_FOUND}")
+message(STATUS "    json-c: ${JSON-C_FOUND}")
+message(STATUS "    libcurl: ${LIBCURL_FOUND}")
+message(STATUS "    OpenSSL: ${OpenSSL_FOUND}")
