@@ -274,9 +274,9 @@ egress_control:
 
 ## 📞 Контакты
 
-- **GitHub**: [github.com/yourorg/redteam-si](https://github.com/yourorg/redteam-si)
+- **GitHub**: [https://github.com/developer3000S/redteam-si](https://github.com/developer3000S/redteam-si)
 - **Discord**: Канал `#redteam-platform`
-- **Email**: redteam@example.com
+- **Email**: developer3000@mail.ru
 
 ## 🏷️ Ключевые слова
 
